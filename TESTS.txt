@@ -1,0 +1,15 @@
+test_duplicate_id (test_registry.TestCodec.test_duplicate_id) ... ok
+test_duplicate_key (test_registry.TestCodec.test_duplicate_key) ... ok
+test_fixture (test_registry.TestCodec.test_fixture) ... ok
+test_large (test_registry.TestCodec.test_large) ... ok
+test_no_namespace (test_registry.TestCodec.test_no_namespace) ... ok
+test_roundtrip (test_registry.TestCodec.test_roundtrip) ... ok
+test_trailing (test_registry.TestCodec.test_trailing) ... ok
+test_truncation (test_registry.TestCodec.test_truncation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+Standalone Java codec: PASS, byte-identical to Python fixture; duplicate ID rejected.
+Rust compiler not available in local workspace; CI pending. Loader/Pomme integration not compiled or tested.

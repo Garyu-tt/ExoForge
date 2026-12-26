@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/rust/target/
+*.class
+*.jar
+*.log
+/exoforge-registry.rbr

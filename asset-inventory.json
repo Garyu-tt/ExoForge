@@ -1,0 +1,44 @@
+{
+  "kind": "asset declaration inventory, NOT runtime state IDs",
+  "jars": [
+    {
+      "jar": "create-1.20.1-6.0.8.jar",
+      "blockstate_files_by_namespace": {
+        "create": 643
+      },
+      "categories": {
+        "variant_files": 560,
+        "multipart_files": 83
+      }
+    },
+    {
+      "jar": "ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+      "blockstate_files_by_namespace": {
+        "immersiveengineering": 295
+      },
+      "categories": {
+        "variant_files": 290,
+        "multipart_files": 5
+      }
+    },
+    {
+      "jar": "createdeco-2.0.3-1.20.1-forge.jar",
+      "blockstate_files_by_namespace": {
+        "createdeco": 397
+      },
+      "categories": {
+        "multipart_files": 102,
+        "variant_files": 295
+      }
+    },
+    {
+      "jar": "Mekanism-1.20.1-10.4.16.80.jar",
+      "blockstate_files_by_namespace": {
+        "mekanism": 200
+      },
+      "categories": {
+        "variant_files": 200
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+name: Registry codecs
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  codec:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: python3 -m unittest discover -s tests -v
+      - run: |
+          java java/common/SnapshotCodec.java /tmp/exoforge-java.rbr
+          cmp /tmp/exoforge-java.rbr tests/synthetic.rbr
+      - run: cargo +stable test --manifest-path rust/Cargo.toml
+      - run: cargo +stable run --manifest-path rust/Cargo.toml -- /tmp/exoforge-java.rbr
